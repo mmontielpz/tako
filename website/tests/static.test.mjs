@@ -72,9 +72,14 @@ test('rendered HTML enforces canonical TAKO identity, v0.1.0a3 version parity, a
   const expectedVersion = pyproject.match(/^version = "([^"]+)"/m)?.[1];
   assert.ok(expectedVersion, 'pyproject.toml version missing');
   const home = read('index.html');
+  const brand = read('brand/index.html');
   assert.match(home, /TAKO/);
   assert.match(home, new RegExp(expectedVersion.replace(/\./g, '\\.')));
   assert.match(home, /https:\/\/github\.com\/mmontielpz\/tako/);
+  assert.match(home, /\/tako\/brand\/mascot\/tako_researching_01\.png/, 'home must render Canonical Mascot V4');
+  assert.match(brand, /Canonical Mascot V4/, 'brand page must document Canonical Mascot V4');
+  assert.doesNotMatch(brand, /16×16/, 'brand page must not advertise superseded 16x16 mascot');
+  assert.ok(existsSync(join(dist, 'brand/mascot/tako_researching_01.png')), 'tako_researching_01.png missing from dist');
   for (const name of pages) {
     const html = read(name);
     assert.doesNotMatch(html, /tako_researcher_preview-0\.1\.0a2/, `${name}: stale 0.1.0a2 wheel`);
