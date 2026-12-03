@@ -1,0 +1,29 @@
+---
+title: Capabilities & Scientific Integrity
+description: Evidence-grounded classification of TAKO capabilities, CLI vs. desktop status, and scientific limitations.
+---
+
+import { version } from '../../lib/canonical.mjs';
+
+TAKO (<code>v{version()}</code>) separates demonstrated capabilities from simulated fixtures, experimental desktop foundations, and long-term roadmap goals.
+
+## Capability Classification
+
+| Capability | Status | Evidence & Boundaries |
+| --- | --- | --- |
+| Zero-dependency Python CLI (`tako`) & deterministic exports | **`DEMONSTRATED`** | Published <code>v{version()}</code> wheel (`--no-deps`); CI on Ubuntu (Python `3.9`–`3.14`) & Windows (`3.12`) |
+| Bounded open-access discovery (`OpenAlex`, `arXiv`, `Crossref`) | **`LIVE_QUALIFIED`** | Qualified in `M024E` with explicit request budgets and polite pacing |
+| Verified (`references.bib`) vs. candidate (`references_candidates.bib`) separation & abstention | **`OFFLINE_VALIDATED`** | Verified by deterministic regression suites (`tests/sota_discovery`, `tests/sota_ai_native`) |
+| Offline cryptographic evidence signing (`tools/evidence_auth`) | **`OFFLINE_VALIDATED`** | Source-only (`25` probes in `tests/evidence_auth`); excluded from zero-dependency CLI wheel |
+| Rust/Tauri/Preact desktop engine & UI (`src/`, `bridge/`, `ui/`) | **`EXPERIMENTAL`** | Tested in CI (`cargo test`, `ui` vitest); active vertical slice on `develop` (PR #33); not a packaged desktop release |
+| Offline fixture replay (`tako sota-ai --provider fixture`) | **`SIMULATED`** | Deterministic zero-network replay for testing and demonstrations |
+| Native macOS & native Ubuntu desktop | **`NOT_TESTED`** | Native Linux qualification performed on CachyOS; Ubuntu & Windows covered via CI |
+| 14+ institutional/publisher adapters (`Scopus`, `PubMed`, `IEEE`, etc.) | **`DOCUMENTED_ONLY`** | Listed in `tako providers list`; disabled until implemented |
+| Cumulative research memory, scientific RAG, knowledge graphs, career continuity | **`PLANNED`** | Long-term ARDE vision only |
+
+## Scientific Integrity Boundaries
+
+- **No autonomous scientific discovery:** TAKO does not claim complete literature coverage, guaranteed citation accuracy, or scientific superiority.
+- **No PDF parsing:** Zero-dependency mode ingests `.txt`, `.md`, `.xml` (JATS), `.json`, `.bib`, and `.ris` only.
+- **No semantic extraction:** Evidence processing normalizes supplied fields and metadata; unsupported claims remain `NOT_VERIFIED` or `INSUFFICIENT_EVIDENCE`.
+- **No credentials in workspaces:** User config lives in `~/.config/tako/config.json` (Linux) or `%APPDATA%\tako\config.json` (Windows) and never stores secrets.

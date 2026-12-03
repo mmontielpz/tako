@@ -1,0 +1,73 @@
+/* Tokyo Scientific Wizard V3 (Dark & Light). Zero external font requests. */
+:root {
+  --sl-color-black: #0d0d1d;
+  --sl-color-gray-6: #171628;
+  --sl-color-gray-5: #211f35;
+  --sl-color-gray-4: #383457;
+  --sl-color-gray-3: #a79fc0;
+  --sl-color-gray-2: #a79fc0;
+  --sl-color-gray-1: #e8e4f0;
+  --sl-color-white: #e8e4f0;
+  --sl-color-text: #e8e4f0;
+  --sl-color-accent: #a666f5;
+  --sl-color-accent-high: #b07cff;
+  --sl-color-accent-low: #211f35;
+  --sl-color-text-accent: #b07cff;
+  --sl-color-text-invert: #0d0d1d;
+  --sl-color-bg: #0d0d1d;
+  --sl-color-bg-nav: #171628;
+  --sl-color-bg-sidebar: #171628;
+  --sl-color-hairline: #2e2a4a;
+  --sl-font: Inter, system-ui, -apple-system, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+:root[data-theme='light'] {
+  --sl-color-black: #ffffff;
+  --sl-color-gray-6: #eae4f5;
+  --sl-color-gray-5: #d6cceb;
+  --sl-color-gray-4: #5e5578;
+  --sl-color-gray-3: #5e5578;
+  --sl-color-gray-2: #1b1530;
+  --sl-color-gray-1: #1b1530;
+  --sl-color-white: #1b1530;
+  --sl-color-text: #1b1530;
+  --sl-color-accent: #5b2fb8;
+  --sl-color-accent-high: #472199;
+  --sl-color-accent-low: #eae4f5;
+  --sl-color-text-accent: #5b2fb8;
+  --sl-color-text-invert: #ffffff;
+  --sl-color-bg: #f6f3fb;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #ffffff;
+  --sl-color-hairline: #d6cceb;
+}
+
+.hero img {
+  image-rendering: pixelated;
+  max-width: 14rem;
+  margin-inline: auto;
+}
+
+.asset-frame {
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--sl-color-gray-6);
+  margin: 1rem 0;
+  padding: 0.75rem;
+}
+
+.asset-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
