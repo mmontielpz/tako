@@ -1,0 +1,54 @@
+---
+title: Your Research Mate.
+description: TAKO — A local-first Scientific Research Workspace (Agentic Research Development Environment).
+template: splash
+hero:
+  tagline: A local-first workspace for scientific discovery, bibliographic verification, and reproducible research workflows.
+  image:
+    html: '<img src="/tako/brand/tako-icon.svg" alt="TAKO pixel-art octopus mascot" width="224" height="224" />'
+  actions:
+    - text: Getting Started
+      link: /tako/getting-started/
+    - text: Capabilities & Integrity
+      link: /tako/capabilities/
+      variant: secondary
+    - text: GitHub Repository
+      link: https://github.com/mmontielpz/tako
+      variant: minimal
+---
+
+import { version, wheelFile } from '../../lib/canonical.mjs';
+
+:::note[Experimental CLI Preview — v{version()}]
+Published on [GitHub Releases](https://github.com/mmontielpz/tako/releases/tag/v0.1.0a3) as a zero-dependency Python CLI wheel (`{wheelFile()}`). No PyPI package. The Rust/Tauri desktop foundation lives in the repository (`develop` / PR #33) and is **not** yet a packaged desktop release.
+:::
+
+## How TAKO Works
+
+1. **Configure & Init:** Select a free open-access profile (`tako setup --profile free --non-interactive`) and initialize a portable research workspace (`tako init`).
+2. **Discover:** Run an offline fixture replay (`--provider fixture`) or bounded open-access literature discovery (`OpenAlex`, `arXiv`, `Crossref`) with strict request budgets.
+3. **Verify Evidence:** Separate verified bibliographic records (`references.bib`) from unverified candidates (`references_candidates.bib`), abstaining (`INSUFFICIENT_EVIDENCE`) when support is absent.
+4. **Export:** Produce deterministic Markdown, CSV, JSON, BibTeX, and RIS research artifacts (`tako export --format all`).
+
+## Offline Fixture Walkthrough (Zero Network Calls)
+
+```bash
+tako init --workspace ./my_research \
+  --topic "Graph Neural Networks for Molecular Property Prediction" \
+  --objective "Identify foundational message-passing methods and reported limitations"
+tako sota-ai --topic "Graph Neural Networks for Molecular Property Prediction" \
+  --objective "Identify foundational message-passing methods and reported limitations" \
+  --provider fixture --out-dir ./my_research/ai_out
+tako evidence --workspace ./my_research --from-workflow-dir ./my_research/ai_out --out-dir ./my_research/evidence_ai
+tako export --workspace ./my_research --out-dir ./my_research/export_out --format all
+```
+
+*Fixture mode replays a bundled offline dataset (`example_fixture.json`) with zero external network or model calls.*
+
+## Scientific Integrity First
+
+- **No fabricated citations:** Verified bibliography is strictly isolated from unverified candidates.
+- **No PDF parsing or semantic extraction:** Zero-dependency mode normalizes supplied metadata and text (`.txt`, `.md`, `.xml`, `.json`, `.bib`, `.ris`).
+- **Strict source vs. assistant boundary:** Open-access bibliographic APIs (`OpenAlex`, `arXiv`, `Crossref`) are kept strictly separate from AI coding assistants.
+
+[GitHub Repository](https://github.com/mmontielpz/tako) · [Release `v0.1.0a3`](https://github.com/mmontielpz/tako/releases/tag/v0.1.0a3) · [Sources & Assistants](/tako/sources-and-assistants/) · [Brand Assets](/tako/brand/)

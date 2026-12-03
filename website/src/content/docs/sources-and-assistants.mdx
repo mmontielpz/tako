@@ -1,0 +1,28 @@
+---
+title: Scientific Sources & AI Assistants
+description: Strict separation between bibliographic scientific data sources and native AI coding-agent assistants in TAKO.
+---
+
+TAKO maintains a strict architectural and disclosure boundary between **scientific bibliographic data sources** and **AI coding-agent assistants**.
+
+## A. Scientific Information Sources
+
+Scientific metadata APIs are research data sources, not commercial model inference APIs.
+
+| Source | Status | Details |
+| --- | --- | --- |
+| **OpenAlex** | **`LIVE_QUALIFIED`** | Default free open-access bibliographic source (`tako sota`) |
+| **arXiv** | **`LIVE_QUALIFIED`** | Atom 1.0 API with 1 req/3s polite pacing (`--sources arxiv`) |
+| **Crossref** | **`LIVE_QUALIFIED`** | Polite-pool REST API (`--sources crossref`) |
+| **Semantic Scholar** | **`EXPERIMENTAL`** (`RATE_LIMITED`) | Optional; anonymous shared pool hit HTTP `429` in `M024E` |
+| **Google Scholar** | **`DEMONSTRATED`** (`MANUAL_ASSISTED`) | Generates search URLs and imports user exports; zero scraping |
+| **Scopus, IEEE Xplore, PubMed, WoS, Zotero, CORE, Unpaywall, etc. (14+)** | **`DOCUMENTED_ONLY`** | Visible in `tako providers list`; disabled until adapters are implemented. API key possession never implies verified institutional entitlement. |
+
+## B. AI Assistants & Native CLI Tools
+
+| Assistant | Status | Details & Disclosures |
+| --- | --- | --- |
+| **GitHub Copilot CLI** | **`EXPERIMENTAL`** (`PARTIAL` isolation) | Excluded from the default security-qualified scope. Requires explicit `--allow-paid-api` flag; token/USD usage is `UNKNOWN` and underlying CLI HTTP traffic is `NOT_OBSERVABLE`. |
+| **Antigravity (AGY)** | **`DEMONSTRATED`** (`EXTERNAL_CLI_ASSISTANT`) | Operates `tako` CLI externally; not a native `sota-ai` provider. |
+
+TAKO adds no direct commercial model inference SDKs or API-key-driven LLM clients in this public-presence release. See [Agent Starter Prompts](https://github.com/mmontielpz/tako/blob/main/docs/AGENT_STARTER_PROMPTS.md) and [Security Limitations](https://github.com/mmontielpz/tako/blob/main/docs/architecture/SECURITY_LIMITATIONS.md).

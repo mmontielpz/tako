@@ -1,8 +1,19 @@
 cff-version: 1.2.0
-message: "If you use TAKO in your research workflow, please cite this repository."
-title: "TAKO: Agentic Research Development Environment (ARDE)"
-version: "0.1.0a2"
+message: "If you use TAKO in your research workflow, please cite this repository and exact version."
+title: "TAKO: Scientific Research Workspace (Agentic Research Development Environment)"
+type: software
+version: "0.1.0a3"
 license: Apache-2.0
 repository-code: "https://github.com/mmontielpz/tako"
+url: "https://mmontielpz.github.io/tako/"
 authors:
-  - name: "Miguel Lopez"
+  - family-names: "Lopez"
+    given-names: "Miguel"
+keywords:
+  - "scientific-research"
+  - "research-workspace"
+  - "literature-review"
+  - "bibliography"
+  - "reproducible-research"
+  - "open-science"
+  - "local-first"
