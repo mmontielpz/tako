@@ -1,9 +1,66 @@
 ---
 title: Brand Assets & Visual Identity
-description: TAKO Tokyo Scientific Wizard V3 palette, pixel-art octopus mascot, and asset provenance.
+description: TAKO Tokyo Scientific Wizard V3 palette, Canonical Mascot V4 (32×32) sprite suite, and asset provenance.
 ---
 
-TAKO's visual identity is **Tokyo Scientific Wizard V3**: deep obsidian night surfaces paired with scientific violet (`#A666F5`), a high-contrast light counterpart for documentation, and the repository-owned 16×16 pixel-art octopus companion (`ui/src/pixelGrid.ts`).
+TAKO's visual identity is **Tokyo Scientific Wizard V3**: deep obsidian night surfaces (`#0D0D1D`) paired with scientific violet (`#A666F5`), a high-contrast light counterpart for documentation, and the approved **Canonical Mascot V4 (`32×32` RGBA)** sprite suite recovered directly from TAKO's native desktop onboarding experience (`WelcomeMascot.tsx` & `TakoMascot.tsx`).
+
+## Canonical Mascot V4 — Desktop Onboarding & Research Variants
+
+All sprites are original `32×32` RGBA pixel art rendered with nearest-neighbor scaling (`image-rendering: pixelated`).
+
+<div class="mascot-grid">
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_researching_01.png" alt="TAKO wearing cyan-lensed research glasses" width="80" height="80" />
+    <strong>Research Glasses</strong>
+    <span>Canonical Hero Pose</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_awake_01.png" alt="TAKO awake with attentive glint" width="80" height="80" />
+    <strong>Awake</strong>
+    <span>Attentive Glint</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_searching_01.png" alt="TAKO searching with magnifying glass" width="80" height="80" />
+    <strong>Searching</strong>
+    <span>Literature Discovery</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_reading_01.png" alt="TAKO reading an open book" width="80" height="80" />
+    <strong>Reading</strong>
+    <span>Evidence Inspection</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_reviewing_01.png" alt="TAKO reviewing a checklist" width="80" height="80" />
+    <strong>Reviewing</strong>
+    <span>Bibliographic Check</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_analyzing_01.png" alt="TAKO analyzing comparative charts" width="80" height="80" />
+    <strong>Analyzing</strong>
+    <span>Comparative Synthesis</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_writing_01.png" alt="TAKO writing research notes" width="80" height="80" />
+    <strong>Writing</strong>
+    <span>Report & Exports</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_thinking_active_01.png" alt="TAKO thinking actively" width="80" height="80" />
+    <strong>Thinking</strong>
+    <span>Reflective State</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_success_01.png" alt="TAKO celebrating completion" width="80" height="80" />
+    <strong>Completed</strong>
+    <span>Milestone Done</span>
+  </div>
+  <div class="mascot-card">
+    <img src="/tako/brand/mascot/tako_idle_02.png" alt="TAKO sleeping during onboarding intro" width="80" height="80" />
+    <strong>Resting</strong>
+    <span>Onboarding Intro</span>
+  </div>
+</div>
 
 ## Header Banners
 
@@ -23,13 +80,14 @@ TAKO's visual identity is **Tokyo Scientific Wizard V3**: deep obsidian night su
 
 ## Tokyo Scientific Wizard V3 Tokens
 
-| Token | Dark | Light | Role |
+| Token | Dark (`.wizard-v3`) | Light | Role |
 | --- | --- | --- | --- |
 | Obsidian / Canvas | `#0D0D1D` | `#F6F3FB` | Page background |
-| Surface | `#171628` | `#FFFFFF` | Navigation & panels |
-| Elevated Surface | `#211F35` | `#EAE4F5` | Callouts & code frames |
-| Primary Violet | `#A666F5` | `#5B2FB8` | Focus, links, primary actions |
-| Primary Text | `#E8E4F0` | `#1B1530` | Body copy |
-| Muted Text | `#A79FC0` | `#5E5578` | Secondary captions |
+| Panel Surface | `#171628` | `#FFFFFF` | Navigation & panels |
+| Card Surface | `#211F35` | `#EAE4F5` | Callouts & code frames |
+| Border | `#38304F` | `#DDD6FE` | Subtle dividers |
+| Primary Violet | `#A666F5` | `#7F3ED6` | Focus, links, primary actions |
+| Primary Text | `#F4F0FF` | `#1B1530` | Body copy |
+| Muted Text | `#B4ADC7` | `#5E5578` | Secondary captions |
 
 Asset provenance and licensing: [BRANDING_AND_PROVENANCE.md](https://github.com/mmontielpz/tako/blob/main/docs/assets/BRANDING_AND_PROVENANCE.md) · Code & docs licensed under [Apache-2.0](https://github.com/mmontielpz/tako/blob/main/LICENSE).
