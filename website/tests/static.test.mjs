@@ -78,6 +78,7 @@ test('rendered HTML enforces canonical TAKO identity, v0.1.0a3 version parity, a
   for (const name of pages) {
     const html = read(name);
     assert.doesNotMatch(html, /tako_researcher_preview-0\.1\.0a2/, `${name}: stale 0.1.0a2 wheel`);
+    assert.doesNotMatch(html, /\{(?:wheelFile|version|docsUrl|repoUrl|releaseUrl)\(\)\}/, `${name}: uninterpolated MDX expression`);
     assert.doesNotMatch(html, /AI-SDLC Lite/i, `${name}: unintended AI-SDLC Lite reference`);
   }
 });

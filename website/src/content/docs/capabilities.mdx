@@ -5,13 +5,13 @@ description: Evidence-grounded classification of TAKO capabilities, CLI vs. desk
 
 import { version } from '../../lib/canonical.mjs';
 
-TAKO (`v{version()}`) separates demonstrated capabilities from simulated fixtures, experimental desktop foundations, and long-term roadmap goals.
+TAKO (<code>v{version()}</code>) separates demonstrated capabilities from simulated fixtures, experimental desktop foundations, and long-term roadmap goals.
 
 ## Capability Classification
 
 | Capability | Status | Evidence & Boundaries |
 | --- | --- | --- |
-| Zero-dependency Python CLI (`tako`) & deterministic exports | **`DEMONSTRATED`** | Published `v{version()}` wheel (`--no-deps`); CI on Ubuntu (Python `3.9`–`3.14`) & Windows (`3.12`) |
+| Zero-dependency Python CLI (`tako`) & deterministic exports | **`DEMONSTRATED`** | Published <code>v{version()}</code> wheel (`--no-deps`); CI on Ubuntu (Python `3.9`–`3.14`) & Windows (`3.12`) |
 | Bounded open-access discovery (`OpenAlex`, `arXiv`, `Crossref`) | **`LIVE_QUALIFIED`** | Qualified in `M024E` with explicit request budgets and polite pacing |
 | Verified (`references.bib`) vs. candidate (`references_candidates.bib`) separation & abstention | **`OFFLINE_VALIDATED`** | Verified by deterministic regression suites (`tests/sota_discovery`, `tests/sota_ai_native`) |
 | Offline cryptographic evidence signing (`tools/evidence_auth`) | **`OFFLINE_VALIDATED`** | Source-only (`25` probes in `tests/evidence_auth`); excluded from zero-dependency CLI wheel |

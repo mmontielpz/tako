@@ -5,7 +5,7 @@ description: Reproducible installation of TAKO v0.1.0a3 from GitHub Releases and
 
 import { version, wheelFile } from '../../lib/canonical.mjs';
 
-TAKO (`v{version()}`, Experimental CLI Preview) is distributed as a zero-dependency Python (`>= 3.9`) wheel via **GitHub Releases**. There is no PyPI package.
+TAKO (<code>v{version()}</code>, Experimental CLI Preview) is distributed as a zero-dependency Python (`>= 3.9`) wheel via **GitHub Releases**. There is no PyPI package.
 
 ## Download-Inspect-Execute Bootstrap (Linux)
 
@@ -15,23 +15,23 @@ less install-tako.sh
 bash install-tako.sh
 ```
 
-See [Linux Distribution Guide](https://github.com/mmontielpz/tako/blob/main/docs/LINUX_DISTRIBUTION.md) for `--version v{version()}`, `SHA256SUMS` verification, `tako update`, and `tako uninstall`.
+See [Linux Distribution Guide](https://github.com/mmontielpz/tako/blob/main/docs/LINUX_DISTRIBUTION.md) for <code>--version v{version()}</code>, `SHA256SUMS` verification, `tako update`, and `tako uninstall`.
 
 ## Offline Wheel Install (`--no-deps`)
 
-Download `{wheelFile()}` and `SHA256SUMS` from [Release `v{version()}`](https://github.com/mmontielpz/tako/releases/tag/v0.1.0a3):
+Download <code>{wheelFile()}</code> and `SHA256SUMS` from [Release v0.1.0a3](https://github.com/mmontielpz/tako/releases/tag/v0.1.0a3):
 
 ```bash
 # Linux
 python3 -m venv .tako-venv
-.tako-venv/bin/pip install --no-deps {wheelFile()}
+.tako-venv/bin/pip install --no-deps tako_researcher_preview-0.1.0a3-py3-none-any.whl
 .tako-venv/bin/tako --version
 ```
 
 ```powershell
 # Windows (PowerShell)
 python -m venv .tako-venv
-.\.tako-venv\Scripts\python.exe -m pip install --no-deps {wheelFile()}
+.\.tako-venv\Scripts\python.exe -m pip install --no-deps tako_researcher_preview-0.1.0a3-py3-none-any.whl
 .\.tako-venv\Scripts\tako.exe --version
 ```
 
