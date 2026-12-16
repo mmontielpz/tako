@@ -21,7 +21,7 @@ TAKO is an open-source, local-first **Scientific Research Workspace** built for 
 > [!NOTE]
 > **Status:** Experimental CLI Preview — latest public pre-release **`v0.1.0a3`** (`tako-researcher-preview`, zero external Python runtime dependencies; GitHub Releases wheel only, no PyPI package). Qualified natively on **CachyOS Linux** (Python `3.14`); CI-tested on **Ubuntu 24.04 LTS** (Python `3.9`–`3.14`) and **Windows** (Python `3.12`); native macOS is `NOT_TESTED`. The Rust/Tauri/TypeScript desktop foundation (`src/`, `bridge/`, `ui/`, `src-tauri/`) is present in this repository with active vertical-slice work on `develop` (PR #33), **not** yet a packaged desktop release.
 
-[Website](https://mmontielpz.github.io/tako/) · [Quickstart](https://mmontielpz.github.io/tako/getting-started/) · [Capabilities & Integrity](https://mmontielpz.github.io/tako/capabilities/) · [Sources & Assistants](https://mmontielpz.github.io/tako/sources-and-assistants/) · [Architecture](https://mmontielpz.github.io/tako/architecture/) · [Roadmap](docs/product/ROADMAP.md) · [Brand Assets](https://mmontielpz.github.io/tako/brand/)
+[Website](https://miguelmontiel.com/tako/) · [Quickstart](https://miguelmontiel.com/tako/getting-started/) · [Capabilities & Integrity](https://miguelmontiel.com/tako/capabilities/) · [Sources & Assistants](https://miguelmontiel.com/tako/sources-and-assistants/) · [Architecture](https://miguelmontiel.com/tako/architecture/) · [Roadmap](docs/product/ROADMAP.md) · [Brand Assets](https://miguelmontiel.com/tako/brand/)
 
 ---
 

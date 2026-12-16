@@ -5,7 +5,7 @@ type: software
 version: "0.1.0a3"
 license: Apache-2.0
 repository-code: "https://github.com/mmontielpz/tako"
-url: "https://mmontielpz.github.io/tako/"
+url: "https://miguelmontiel.com/tako/"
 authors:
   - family-names: "Lopez"
     given-names: "Miguel"
