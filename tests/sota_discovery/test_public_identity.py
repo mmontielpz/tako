@@ -24,8 +24,8 @@ class TakoPublicIdentityTest(unittest.TestCase):
         self.assertIn(f"tako_researcher_preview-{version}-py3-none-any.whl", readme)
         self.assertIn(f'version: "{version}"', citation)
         self.assertIn(version, security)
-        self.assertIn("https://mmontielpz.github.io/tako/", readme)
-        self.assertIn("https://mmontielpz.github.io/tako/", citation)
+        self.assertIn("https://miguelmontiel.com/tako/", readme)
+        self.assertIn("https://miguelmontiel.com/tako/", citation)
 
     def test_no_stale_010a2_wheel_in_primary_readme_install(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

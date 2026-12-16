@@ -1,6 +1,6 @@
 # Website
 
-The official **TAKO** public website: Astro with Starlight, static output, published at <https://mmontielpz.github.io/tako/>.
+The official **TAKO** public website: Astro with Starlight, static output, published at <https://miguelmontiel.com/tako/>.
 
 ## Run locally
 

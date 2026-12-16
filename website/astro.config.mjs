@@ -1,7 +1,7 @@
 import { defineConfig, passthroughImageService } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-const site = 'https://mmontielpz.github.io';
+const site = 'https://miguelmontiel.com';
 const base = '/tako';
 const card = `${site}${base}/brand/social-preview.png`;
 const publish = process.env.TAKO_PUBLISH === 'true';
